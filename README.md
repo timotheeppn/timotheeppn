@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="Android" src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white">
+  <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
@@ -20,7 +25,7 @@
 
 ## Bonjour, moi c'est Timothée
 
-Étudiant ingénieur en **génie informatique à l'[UTC](https://www.utc.fr)** (Université de Technologie de Compiègne), filière **Intelligence artificielle et sciences des données**. Ce qui m'attire : la **data et l'IA**, de l'analyse de données à leur mise au service de vrais besoins.
+Étudiant ingénieur en **génie informatique à l'[UTC](https://www.utc.fr)** (Université de Technologie de Compiègne) en apprentissage, filière **INES (systèmes embarqués)**, et **apprenti chef de projet informatique** à l'aéroport Paris-Charles de Gaulle depuis septembre 2025. Ce qui m'attire : les **systèmes embarqués** et le **pilotage de projets informatiques**, du besoin terrain jusqu'à l'outil déployé.
 
 Je préfère des outils faits pour moi plutôt que dix applications qui ne se parlent pas. Alors je les construis, pour **organiser mes journées, mes études et mes projets** au même endroit.
 
@@ -62,16 +67,29 @@ C'est un module de Jarvis, inspiré du projet open source [second-brain](https:/
 
 **Objectif** : ouvrir n'importe lequel de mes outils en une touche. Les sites sont rangés par thèmes, avec une recherche instantanée et un mode édition, et les mêmes réglages valent dans tous mes navigateurs. Le Portail est écrit en HTML, CSS et JavaScript sans framework, avec un petit serveur Python.
 
+## Expérience
+
+**Apprenti chef de projet informatique** · Onet Airport Services (groupe Onet), aéroport Paris-Charles de Gaulle · *depuis septembre 2025*
+
+Outils utilisés au quotidien : Kotlin et Android Studio, C, Raspberry Pi, Linux, Wireshark, PuTTY, JavaScript, Power Platform (Power Apps, Power Automate, Power Pages), Excel. Côté gestion de projet : expression du besoin, cahier des charges, plans de test, comparaison de fournisseurs.
+
+**Nageur sauveteur** · piscine municipale, Seine-et-Marne · *2022 à 2024*
+<br><sub>Surveillance, sauvetages, accueil et encadrement du public : analyser une situation, réagir vite, travailler en équipe.</sub>
+
 ## Parcours
 
 | | |
 |---|---|
-| **Depuis 2025** | Université de Technologie de Compiègne : génie informatique, filière Intelligence artificielle et sciences des données |
-| **Avant** | Classe préparatoire PT au lycée Lafayette (cycle préparatoire orienté sciences de l'ingénieur) |
-| **Saisons d'été** | Nageur sauveteur : analyser une situation, réagir vite, travailler en équipe, assumer des responsabilités |
+| **2025 à 2028** | Université de Technologie de Compiègne : génie informatique en apprentissage, filière INES (systèmes embarqués). Cours : algorithmique et structures de données (C), systèmes d'exploitation, développement web, bases de données, recherche opérationnelle, intelligence artificielle |
+| **2022 à 2025** | Classes préparatoires : PCSI au lycée Jean Jaurès, puis PTSI/PT au lycée Lafayette. Projet de recherche : conception d'un sonar et programmation de son pilotage en Python |
 
-**Compétences** : Python, SQL, Excel, TypeScript, développement web (FastAPI, Next.js), tests automatisés.
-**Qualités** : esprit d'équipe, adaptabilité, curiosité, proactivité, créativité.
+- **Langages** : C, Python, Kotlin, JavaScript, TypeScript, SQL.
+- **Systèmes embarqués** : Raspberry Pi, Linux (Ubuntu), protocoles USB, Wireshark, PuTTY, API REST.
+- **Outils** : Android Studio, Visual Studio, Power Apps, Power Automate, Power Pages, Excel, SolidWorks.
+- **Gestion de projet** : expression du besoin, cahier des charges, plans de test, comparaison de fournisseurs.
+- **Langues** : français (langue maternelle), anglais (B2 certifié, séjours linguistiques à Cork et Galway, Irlande), espagnol (A2).
+- **Certificats** : PSE1 (premiers secours en équipe), BNSSA (sauveteur aquatique).
+- **À côté** : water-polo (10 ans en national), piano (6 ans de conservatoire), calisthenics (5 ans).
 
 ## Ce que j'aime faire
 

@@ -26,6 +26,24 @@ Je préfère des outils faits pour moi plutôt que dix applications qui ne se pa
 
 Mes principes : **mes données restent chez moi**, ça marche aussi bien au doigt qu'à la souris, et chaque changement passe par des **tests automatiques** avant d'être livré.
 
+## Apprenti Chef de Projet Informatique | UTC
+
+Passionné par le cycle de vie complet des solutions numériques, j'allie expertise technique, rigueur méthodologique et pilotage de projet pour créer des solutions performantes tout en accompagnant efficacement les équipes dans leur transition numérique.
+
+### Expertise technique & systèmes
+
+- **Développement** : maîtrise du cycle de vie logiciel (Kotlin, Java, Python, C) et des standards d'échange (JSON, XML).
+- **Programmation système** : conception de systèmes experts (chaînage avant pour l'aéronautique) et développement bas niveau (manipulation des pipes pour la communication inter-processus).
+- **Analyse & stratégie** : étude des modèles économiques complexes et analyse de viabilité structurelle.
+
+### Pilotage & méthodologie
+
+- **Gestion de projet** : pilotage opérationnel en milieu Agile, orienté Lean Management et Kanban.
+- **Résolution de problèmes** : application rigoureuse de la méthode 8D (8 Disciplines) pour identifier les causes racines et déployer des actions correctives pérennes.
+- **Conduite du changement** : spécialisé dans l'anticipation des impacts organisationnels pour garantir l'adoption durable des outils déployés.
+
+Cette double compétence, entre programmation système et vision stratégique, me permet d'aborder les défis complexes avec une approche structurée, centrée sur l'optimisation des processus et l'humain.
+
 ## Ce sur quoi je travaille
 
 ### Jarvis : un tableau de bord personnel <sub>(dépôt privé)</sub>

@@ -14,7 +14,13 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
+<p align="center">
+  <a href="https://fr.linkedin.com/in/timoth%C3%A9e-poupineau-440046361"><img alt="LinkedIn : Timothée Poupineau" src="https://img.shields.io/badge/LinkedIn-Timoth%C3%A9e_Poupineau-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
+
 ## Bonjour, moi c'est Timothée
+
+Étudiant ingénieur en **génie informatique à l'[UTC](https://www.utc.fr)** (Université de Technologie de Compiègne), filière **Intelligence artificielle et sciences des données**. Ce qui m'attire : la **data et l'IA**, de l'analyse de données à leur mise au service de vrais besoins.
 
 Je préfère des outils faits pour moi plutôt que dix applications qui ne se parlent pas. Alors je les construis, pour **organiser mes journées, mes études et mes projets** au même endroit.
 
@@ -37,6 +43,17 @@ C'est un module de Jarvis, inspiré du projet open source [second-brain](https:/
 ### Portail : une page d'accueil personnelle <sub>(dépôt privé)</sub>
 
 **Objectif** : ouvrir n'importe lequel de mes outils en une touche. Les sites sont rangés par thèmes, avec une recherche instantanée et un mode édition, et les mêmes réglages valent dans tous mes navigateurs. Le Portail est écrit en HTML, CSS et JavaScript sans framework, avec un petit serveur Python.
+
+## Parcours
+
+| | |
+|---|---|
+| **Depuis 2025** | Université de Technologie de Compiègne : génie informatique, filière Intelligence artificielle et sciences des données |
+| **Avant** | Classe préparatoire PT au lycée Lafayette (cycle préparatoire orienté sciences de l'ingénieur) |
+| **Saisons d'été** | Nageur sauveteur : analyser une situation, réagir vite, travailler en équipe, assumer des responsabilités |
+
+**Compétences** : Python, SQL, Excel, TypeScript, développement web (FastAPI, Next.js), tests automatisés.
+**Qualités** : esprit d'équipe, adaptabilité, curiosité, proactivité, créativité.
 
 ## Ce que j'aime faire
 

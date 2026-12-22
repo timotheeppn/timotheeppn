@@ -51,11 +51,24 @@ Cette double compétence, entre programmation système et vision stratégique, m
 
 ## Ce sur quoi je travaille
 
-### Jarvis : un tableau de bord personnel <sub>(dépôt privé)</sub>
+### Jarvis : un tableau de bord personnel
 
 **Objectif** : réunir en un seul outil tout ce qui fait une journée (travail, études, sport, sommeil, concentration, objectifs, projets, budget) et en tirer un point clair sur l'avancement. Il fonctionne sur ordinateur, téléphone et tablette, sans compte en ligne : tout reste sur ma machine. Un petit compagnon rappelle ce qui reste à faire et aide à naviguer.
 
-Ce que j'y travaille : une API Python (FastAPI, SQLite), une interface web Next.js pensée d'abord pour le tactile (iPhone, iPad), et des tests de bout en bout sur plusieurs tailles d'écran.
+**Nouveau dans la [version 1.0.0](https://github.com/timotheeppn/jarvis-public/releases/tag/v1.0.0)** : un plan d'épargne qui dit quand chaque projet sera financé et où placer l'argent (calculé par des règles, sans IA), une galaxie qui relie les matières et les notions de mes cours, des pochettes de révision, et une navigation plus fluide.
+
+<p align="center">
+  <img src="assets/jarvis-menu-jarvis-ordinateur.png" alt="Accueil de Jarvis : le compagnon au centre, entouré de ses pages" width="100%">
+</p>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/jarvis-finances-ordinateur.png" alt="Finances : plan d'épargne et date estimée de chaque projet"></td>
+    <td width="50%"><img src="assets/jarvis-galaxie-ordinateur.png" alt="Galaxie des cours : matières et notions reliées en graphe"></td>
+  </tr>
+</table>
+<p align="center"><sub>Captures avec des données factices.</sub></p>
+
+Ce que j'y travaille : une API Python (FastAPI, SQLite), une interface web Next.js pensée d'abord pour le tactile (iPhone, iPad), et des tests de bout en bout et d'accessibilité sur plusieurs tailles d'écran. Le code est sur **[jarvis-public](https://github.com/timotheeppn/jarvis-public)**.
 
 ### Second cerveau : des notes en vrac qui deviennent des actions
 
